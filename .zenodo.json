@@ -1,0 +1,15 @@
+{
+  "title": "Algebraic Structure from Finite Scalar Histories: Exact Reconstruction and Information-Loss Obstructions over the Rationals",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Given a known dimension n, the pointed cyclic restriction of a symmetric rational matrix is reconstructed from 2n ordered scalar records, including its minimal polynomial and, for a nonzero seed, its operator and positive-definite Gram form. Includes a standard-library exact-arithmetic finite check and a Coq development. The paper is licensed CC-BY-4.0; the code, Coq sources and data are licensed MIT (see REUSE.toml).",
+  "creators": [{"name": "Lahtee, Yaoharee"}],
+  "version": "1.0.0",
+  "publication_date": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "keywords": ["finite moments", "cyclic reconstruction", "ordered retention", "rational matrices", "quadratic fields"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24980677", "relation": "cites", "scheme": "doi"}
+  ]
+}

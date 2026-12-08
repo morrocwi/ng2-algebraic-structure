@@ -1,0 +1,20 @@
+{
+  "arithmetic": "Fraction only",
+  "controls": [
+    "P4 determinant, polynomial, sector, embedding",
+    "fixed-seed order collision",
+    "skew spoof",
+    "zero seed",
+    "rational isometry"
+  ],
+  "distinct_polynomials": 27,
+  "graphs": [
+    1,
+    4,
+    38,
+    728
+  ],
+  "rank_deficient": 438,
+  "status": "PASS",
+  "total": 771
+}

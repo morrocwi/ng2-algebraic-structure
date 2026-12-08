@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Algebraic Structure from Finite Scalar Histories: Exact Reconstruction and Information-Loss Obstructions over the Rationals"
+version: "1.0.0"
+date-released: "2026-12-09"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: Lahtee
+    given-names: Yaoharee
+keywords:
+  - finite moments
+  - cyclic reconstruction
+  - ordered retention
+  - rational matrices
+  - quadratic fields
+references:
+  - type: software
+    title: "rma: Retained Matrix Algebra"
+    version: "1.0.1"
+    year: 2026
+    authors:
+      - family-names: Lahtee
+        given-names: Yaoharee
+    doi: "10.5281/zenodo.24980677"

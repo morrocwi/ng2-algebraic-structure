@@ -1,0 +1,15 @@
+build/
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.*.aux
+coq/assumptions.log
+coq/coqchk.log
+.lia.*
+.hypothesis/
+.benchmarks/
+.coverage
+.ruff_cache/
+__pycache__/

@@ -1,0 +1,14 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  all:
+    runs-on: ubuntu-latest
+    container:
+      image: coqorg/coq:8.20
+      options: --user root
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: apt-get update && apt-get install -y --no-install-recommends python3 make texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils
+      - run: eval $(opam env) && make all
